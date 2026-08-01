@@ -20,7 +20,11 @@ import { transformerFileName } from "./src/utils/transformers/fileName";
 import config from "./astro-paper.config";
 
 export default defineConfig({
-  site: config.site.url,
+//  site: config.site.url,
+//https://github.com/basobox/astron/settings/pages  
+  site: "https://basobox.github.io",
+  base: "/astron",
+  output: "static",
   integrations: [
     mdx(),
     sitemap({
