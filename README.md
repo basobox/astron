@@ -166,5 +166,6 @@ Licensed under the MIT License, Copyright © 2026
 Made with 🤍 by [Sat Naing](https://satnaing.dev) 👨🏻‍💻 and [contributors](https://github.com/satnaing/astro-paper/graphs/contributors).
 
 ##REFF
+https://chatgpt.com/share/6a6e2fa4-5620-83ec-b19f-ee8cc1cb934b astronX
 https://chatgpt.com/s/t_6a6e2da90780819197bfe413f5534ab9
 https://chatgpt.com/s/t_6a6e2cd058208191b991c5f3cade8348
